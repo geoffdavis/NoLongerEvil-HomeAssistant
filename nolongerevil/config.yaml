@@ -1,8 +1,8 @@
 ---
-name: "NoLongerEvil HomeAssistant"
+name: "NoLongerEvil HomeAssistant (geoff integration)"
 description: "NLE Nest API - Self-hosted Nest thermostat control"
 url: "https://github.com/codykociemba/NoLongerEvil-HomeAssistant"
-version: "0.0.9"
+version: "0.0.9-geoff.1"
 slug: "nolongerevil"
 init: false
 hassio_api: true
